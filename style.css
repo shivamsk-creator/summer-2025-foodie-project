@@ -1,0 +1,43 @@
+@import url("https://fonts.googleapis.com/css2?family=Quicksand:wght@300..700&display=swap");
+
+* {
+  margin: 0px;
+  padding: 0px;
+  font-family: "Quicksand", sans-serif;
+}
+
+.nav-wrapper {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 10px;
+}
+
+.res-btn {
+  background-color: white;
+  border: 1px solid #e9004b;
+  padding: 15px 25px;
+  border-radius: 30px;
+  font-weight: bold;
+  color: #e9004b;
+  font-size: 16px;
+}
+
+.nav-links-list {
+  display: flex;
+  list-style: none;
+  gap: 10px;
+}
+
+.nav-links-list li a {
+  color: #e9004b;
+  padding: 0px 10px;
+  text-decoration: none;
+}
+
+.nav-links-list li a img {
+  position: relative;
+  top: 3px;
+  margin-left: 3px;
+}
